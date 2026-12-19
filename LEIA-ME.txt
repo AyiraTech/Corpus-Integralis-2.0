@@ -1,0 +1,20 @@
+CORPUS INTEGRALIS RPG — MANUAL DIGITAL
+
+Este pacote contém a estrutura do site para apresentar e documentar as mecânicas do sistema. Não é um criador de fichas, rolador de dados ou ferramenta de jogo.
+
+ARQUIVOS
+- index.html: página principal e estrutura do manual
+- style.css: visual clássico, responsivo e temas
+- script.js: capítulos, navegação, busca e controles de leitura
+- logo.svg: ícone/logo provisório para a aba do navegador
+
+PUBLICAR NO GITHUB PAGES
+1. Abra o repositório Corpus-Integralis.
+2. Add file > Upload files.
+3. Extraia este ZIP no computador e envie os quatro arquivos juntos para a raiz do repositório.
+4. Commit changes.
+5. Settings > Pages: Branch main, pasta /(root), Save.
+6. Aguarde a implantação e abra o endereço do GitHub Pages.
+
+IMPORTANTE
+Os capítulos são uma estrutura editorial. Os trechos “Conteúdo oficial a inserir” devem ser substituídos pelas regras originais do Corpus Integralis. Nenhuma mecânica específica foi inventada ou apresentada como oficial.
